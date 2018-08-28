@@ -1,8 +1,41 @@
 ## `Users`
 | Column Name | Datatype | Details |
 | :--------:|:-----:|:----:|
-| id | ObjectiD|not null, database generated|
+| id | objectId|not null, database generated|
 |email | String|valid email|
 |firstName | String|2 characrters or more|
 |lastName | String|optional|
 |password_digest | String |hash|
+
+## `Business`
+| Column Name | Datatype | Details |
+|:--:|:--:|:--:|
+|id | objectId |not null, database generated|
+|name| String | 2characters or more|
+|services| Array of objectId | Foreign keys to services |
+|address| String | valid address |
+|owner| Number | id of user that owns the business|
+|business hours| Array |  [start, end] |
+|reviews| Array of objectId| Foreign keys to reviews| 
+
+## `Services`
+| Column Name | Datatype | Details |
+|:--:|:--:|:--:|
+|id | objectId |not null, database generated|
+|title| String | 2characters or more|
+|description| String | Optional |
+|price| Number | >=0 |
+|services| Array of objectId | Foreign keys to services |
+|address| String | valid address |
+|owner| Number | id of user that owns the business|
+|reviews| Array of objectId |Foreign keys to reviews |
+
+## `Reviews`
+| Column Name | Datatype | Details |
+|:--:|:--:|:--:|
+|id | objectId |not null, database generated|
+|Service id| objectId | Foreign keys to services|
+|Business id| objectId | Foreign keys to business |
+|Reviewer| objectId | Foreign key to user |
+|Rating| Number | 1-10 |
+|Review details| String | Optional |

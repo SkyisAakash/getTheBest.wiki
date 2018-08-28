@@ -17,6 +17,7 @@
 |owner| Number | id of user that owns the business|
 |business hours| Array |  [start, end] |
 |reviews| Array of objectId| Foreign keys to reviews| 
+|Average rating | Number | Average review rating |
 
 ## `Services`
 | Column Name | Datatype | Details |
@@ -29,6 +30,7 @@
 |address| String | valid address |
 |owner| Number | id of user that owns the business|
 |reviews| Array of objectId |Foreign keys to reviews |
+|Average rating| Number | Average of reviews|
 
 ## `Reviews`
 | Column Name | Datatype | Details |

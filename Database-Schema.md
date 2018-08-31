@@ -26,7 +26,6 @@
 |title| String | 2characters or more|
 |description| String | Optional |
 |price| Number | >=0 |
-|services| Array of objectId | Foreign keys to services |
 |address| String | valid address |
 |owner| Number | id of user that owns the business|
 |reviews| Array of objectId |Foreign keys to reviews |

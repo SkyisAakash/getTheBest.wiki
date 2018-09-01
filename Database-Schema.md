@@ -25,6 +25,7 @@
 |id | objectId |not null, database generated|
 |title| String | 2characters or more|
 |description| String | Optional |
+|category| String | id of the category |
 |price| Number | >=0 |
 |address| String | valid address |
 |owner| Number | id of user that owns the business|
@@ -40,3 +41,11 @@
 |Reviewer| objectId | Foreign key to user |
 |Rating| Number | 1-10 |
 |Review details| String | Optional |
+
+## `Categories`
+| Column Name | Datatype | Details |
+| :--------:|:-----:|:----:|
+| id | objectId|not null, database generated|
+| image | String|url to image|
+|services | Array| keys to services|
+|Name | String||

@@ -28,6 +28,7 @@
 |category| String | id of the category |
 |price| Number | >=0 |
 |address| String | valid address |
+|business|Number | id of business that it belongs to |
 |owner| Number | id of user that owns the business|
 |reviews| Array of objectId |Foreign keys to reviews |
 |Average rating| Number | Average of reviews|
